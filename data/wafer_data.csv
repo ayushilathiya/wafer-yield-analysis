@@ -1,0 +1,11 @@
+die_id,threshold_voltage,current_leakage,pass_fail
+1,0.72,0.0012,Pass
+2,0.75,0.0011,Pass
+3,0.68,0.0025,Fail
+4,0.71,0.0013,Pass
+5,0.80,0.0030,Fail
+6,0.73,0.0010,Pass
+7,0.69,0.0020,Fail
+8,0.74,0.0012,Pass
+9,0.77,0.0015,Pass
+10,0.65,0.0035,Fail
